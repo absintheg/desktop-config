@@ -192,14 +192,13 @@ layout {
         // - CSS-like notation: "rgb(255, 127, 0)", rgba(), hsl() and a few others.
 
         // Color of the ring on the active monitor.
-        // active-color "#7fc8ff"
-        active-color "#e6b450"
+		active-color "#7fc8ff"
 
         // Color of the ring on inactive monitors.
         //
         // The focus ring only draws around the active window, so the only place
         // where you can see its inactive-color is on other monitors.
-        inactive-color "#99782a"
+        inactive-color "#505050"
 
         // You can also use gradients. They take precedence over solid colors.
         // Gradients are rendered the same as CSS linear-gradient(angle, from, to).
@@ -342,6 +341,14 @@ window-rule {
 	open-floating true
 	default-column-width { fixed 1080; }
 	default-window-height { fixed 920; }
+}
+
+window-rule {
+	match app-id="org.gnome.Calculator";
+	default-column-width { fixed 360; }
+	default-window-height { fixed 620; }
+	min-height 620
+	max-height 620
 }
 
 // Work around WezTerm's initial configure bug
