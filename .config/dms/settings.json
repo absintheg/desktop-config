@@ -94,13 +94,13 @@
           "enabled": true,
           "workspaceIndicatorStyle": "pills"
         },
-        "music",
         "focusedWindow"
       ],
       "centerWidgets": [
         "controlCenterButton"
       ],
       "rightWidgets": [
+        "music",
         {
           "id": "systemTray",
           "enabled": true
