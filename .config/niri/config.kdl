@@ -11,8 +11,8 @@ prefer-no-csd
 
 // Cursor theme and size.
 cursor {
-    xcursor-theme "breeze_cursors"
-    xcursor-size 22
+    xcursor-theme "Adwaita"
+    xcursor-size 24
 }
 
 input {
@@ -695,5 +695,4 @@ binds {
 // include "noctalia/config.kdl"
 
 // DMS Include Configs
-include "dms/cursor.kdl"
 include "dms/binds.kdl"
