@@ -1,0 +1,3 @@
+// This line starts waybar, a commonly used bar for Wayland compositors.
+spawn-at-startup "noctalia"
+

@@ -1,0 +1,47 @@
+spawn-at-startup "noctalia"
+
+// Floating Noctalia settings window.
+window-rule {
+	match app-id="dev.noctalia.Noctalia"
+	open-floating true
+	default-column-width { fixed 1080; }
+	default-window-height { fixed 920; }
+}
+
+layer-rule {
+	match namespace="^noctalia-backdrop"
+	place-within-backdrop true
+}
+
+/*
+Noctalia
+Disable xray on all our surfaces so it looks more realistic.
+Noctalia publishes blur regions automatically when ext-background-effects is available.
+*/
+layer-rule {
+	match namespace="^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
+	background-effect {
+		xray false
+		// blur false
+	}
+}
+
+/* Enable blur on noctalia's window switcher and disable xray. */
+layer-rule {
+	match namespace="noctalia-window-switcher"
+	background-effect {
+		blur true
+		xray false
+	}
+}
+
+binds {
+	Mod+Y hotkey-overlay-title="Search DuckDuckGo" { spawn "~/.config/niri/search-ddg"; }
+	Mod+H hotkey-overlay-title="Search Youtube" { spawn "~/.config/niri/search-yt"; }
+
+    Mod+S           hotkey-overlay-title="Run an Application"              { spawn-sh "noctalia msg panel-toggle launcher"; }
+    Mod+X           hotkey-overlay-title="Launch control center"           { spawn-sh "noctalia msg panel-toggle control-center"; }
+	Alt+Tab         hotkey-overlay-title="Open window switcher"            { spawn-sh "noctalia msg window-switcher hold"; }
+	Alt+Shift+Tab   hotkey-overlay-title="Open window switcher (reverse)"  { spawn-sh "noctalia msg window-switcher hold reverse"; }
+	Mod+Shift+Comma hotkey-overlay-title="Toggle noctalia settings"        { spawn-sh "noctalia msg settings-toggle"; }
+}
