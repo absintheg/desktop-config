@@ -478,5 +478,37 @@
   "fontFamily": "Google Sans Flex",
   "currentThemeCategory": "generic",
   "customThemeFile": "/home/me/.config/dms/themes/catppuccin/theme.json",
-  "desktopWidgetInstances": []
+  "desktopWidgetInstances": [],
+  "weatherEnabled": false,
+  "dashCards": [
+    {
+      "id": "clock",
+      "w": 3,
+      "h": 1,
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": "notifications",
+      "w": 3,
+      "h": 5,
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": "calendar",
+      "w": 3,
+      "h": 3,
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "media",
+      "w": 3,
+      "h": 1,
+      "col": 0,
+      "row": 4
+    }
+  ],
+  "dashOptions": {}
 }
