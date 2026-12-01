@@ -126,7 +126,7 @@
       "spacing": 4,
       "innerPadding": 3,
       "bottomGap": 0,
-      "transparency": 0.95,
+      "transparency": 1,
       "widgetTransparency": 1,
       "squareCorners": false,
       "noBackground": false,
@@ -144,7 +144,7 @@
       "visible": true,
       "popupGapsAuto": true,
       "popupGapsManual": 4,
-      "followInterfaceStyle": false,
+      "followInterfaceStyle": true,
       "widgetFollowInterfaceStyle": true,
       "dot": false,
       "attachToScreenEdge": false,
@@ -466,13 +466,13 @@
   "lockScreenShowPowerActions": true,
   "blurLayerOutlineOpacity": 0,
   "blurBorderEnabled": false,
-  "niriLayoutGapsOverride": -1,
-  "radiusStrength": 35,
+  "niriLayoutGapsOverride": -2,
+  "radiusStrength": 30,
   "niriLayoutRadiusOverride": -1,
   "scrollbarsEnabled": true,
   "springBounce": 1,
   "motionEffect": 0,
-  "animationDuration": 323,
+  "animationDuration": 350,
   "reduceMotion": false,
   "enableRippleEffects": true,
   "fontFamily": "Google Sans Flex",
@@ -510,5 +510,15 @@
       "row": 4
     }
   ],
-  "dashOptions": {}
+  "dashOptions": {},
+  "acLockTimeout": 600,
+  "acPostLockMonitorTimeout": 60,
+  "acMonitorTimeout": 0,
+  "acSuspendTimeout": 900,
+  "spotlightSectionViewModes": {
+    "apps": "list"
+  },
+  "blurEnabled": false,
+  "blurBorderSeeded": true,
+  "blurStrength": 40
 }
